@@ -1,0 +1,67 @@
+{
+  "repository": "scholarhaozheng/mobility-network-lab",
+  "repositoryCommit": "88660d96ea06fe297b22b292c07306b5e88ee9b1",
+  "rendering": "Three native SVG viewports show cropped details from proportional full-image WebP previews. Viewports use xMidYMid slice, so the exact visible extent responds to tile proportions. No image content is redrawn or stretched. Each tile opens its unchanged complete original PNG.",
+  "images": [
+    {
+      "id": "g-f051",
+      "label": "Road network",
+      "city": "Hong Kong",
+      "alt": "Hong Kong: cropped detail of physical network and r2 access nodes",
+      "localAsset": "assets/mobility-hong-kong-network.png",
+      "previewAsset": "assets/web/mobility-hong-kong-network-mosaic-1000.webp",
+      "width": 1398,
+      "height": 1982,
+      "crop": [
+        300,
+        600,
+        1045,
+        1395
+      ],
+      "previewBytes": 95890,
+      "sourcePage": "https://scholarhaozheng.github.io/mobility-network-lab/volumes/hong-kong.html",
+      "immutableSourceUrl": "https://raw.githubusercontent.com/scholarhaozheng/mobility-network-lab/88660d96ea06fe297b22b292c07306b5e88ee9b1/docs/assets/atlas/figures/g-f051.png",
+      "sourceSha256": "8ae3f622e2b910e942e714a66c0b309d7745d222552febee40637ea9e958116f"
+    },
+    {
+      "id": "g-f033",
+      "label": "OD demand",
+      "city": "Boston",
+      "alt": "Boston: cropped detail of home\u2013work od distribution",
+      "localAsset": "assets/mobility-boston-od.png",
+      "previewAsset": "assets/web/mobility-boston-od-mosaic-720.webp",
+      "width": 2238,
+      "height": 1402,
+      "crop": [
+        166,
+        178,
+        1974,
+        1277
+      ],
+      "previewBytes": 45068,
+      "sourcePage": "https://scholarhaozheng.github.io/mobility-network-lab/volumes/boston.html#stage-07-trip-distribution--g-f033",
+      "immutableSourceUrl": "https://raw.githubusercontent.com/scholarhaozheng/mobility-network-lab/88660d96ea06fe297b22b292c07306b5e88ee9b1/docs/assets/atlas/figures/g-f033.png",
+      "sourceSha256": "62d8284deee2a913ee70e6351df6da83d6bc39e2e348b851957b91d6c22a405b"
+    },
+    {
+      "id": "g-f037",
+      "label": "H3 zones",
+      "city": "Boston",
+      "alt": "Boston: cropped detail of fine zones, parent zones and physical access",
+      "localAsset": "assets/mobility-boston-zones.png",
+      "previewAsset": "assets/web/mobility-boston-zones-mosaic-1900.webp",
+      "width": 2993,
+      "height": 1494,
+      "crop": [
+        425,
+        520,
+        980,
+        965
+      ],
+      "previewBytes": 115086,
+      "sourcePage": "https://scholarhaozheng.github.io/mobility-network-lab/volumes/boston.html#stage-02-gmns-network-and-access--g-f037",
+      "immutableSourceUrl": "https://raw.githubusercontent.com/scholarhaozheng/mobility-network-lab/88660d96ea06fe297b22b292c07306b5e88ee9b1/docs/assets/atlas/figures/g-f037.png",
+      "sourceSha256": "c0104079573dff6702bde4df25e028b9860964f97e875ed8fd8e6efd2c7a6b23"
+    }
+  ]
+}

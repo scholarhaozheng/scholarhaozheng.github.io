@@ -1,0 +1,823 @@
+/* Content refinement for the classic layout; navigation and the lab feature
+   have their own stylesheets. Keep the existing document and reading order. */
+
+.container {
+  --reading-ink: #283746;
+  --heading-ink: #173b58;
+  --supporting-ink: #576b7b;
+  --reading-border: #dce5ec;
+  max-width: 1120px;
+  padding: 44px 48px 52px;
+  color: var(--reading-ink);
+  border: 1px solid #e4eaf0;
+  border-radius: 6px;
+  box-shadow: 0 3px 18px rgb(23 59 88 / 3%);
+  font-size: 17px;
+  line-height: 1.68;
+}
+
+/* Width/height attributes reserve the intrinsic ratio before lazy loading.
+   A responsive width must never retain the original pixel height. */
+.container img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container > section {
+  margin-top: 52px;
+}
+
+.container > section > h2 {
+  margin: 0 0 26px;
+  padding: 0 0 12px;
+  border-bottom: 1px solid #aebfce;
+  color: var(--heading-ink);
+  font-size: 30px;
+  line-height: 1.24;
+  letter-spacing: -.015em;
+}
+
+.container h3 {
+  margin: 28px 0 16px;
+  color: #35536b;
+  font-size: 21px;
+  line-height: 1.4;
+}
+
+.container a {
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.container .section-note {
+  color: var(--supporting-ink);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+/* A compact identity, followed by comfortable full-width reading text. */
+.container > .profile-section.header-o1 {
+  margin-top: 0;
+  padding-bottom: 30px;
+  border-bottom-color: var(--reading-border);
+  text-align: left;
+}
+
+.container .identity-row {
+  gap: 38px;
+}
+
+.container .profile-identity h1 {
+  margin: 6px 0 17px;
+  color: #173a55;
+  font-size: 46px;
+  line-height: 1.12;
+  letter-spacing: -.025em;
+}
+
+.container .profile-role {
+  color: #3e5161;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.container .profile-role strong {
+  margin-bottom: 9px;
+  color: #254d6e;
+  font-size: 18px;
+  line-height: 1.45;
+}
+
+.container .service-line {
+  color: var(--supporting-ink);
+}
+
+.container .header-o1 .profile-photo img {
+  height: auto;
+  object-fit: contain;
+  border: 1px solid #d5dfe8;
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+.container .header-o1 .profile-info {
+  margin-top: 22px;
+}
+
+.container .header-o1 .intro-note {
+  max-width: 930px;
+  margin: 0 0 19px;
+  color: var(--reading-ink);
+  font-size: 17px;
+  line-height: 1.72;
+}
+
+.container .profile-contact {
+  margin: 12px 0 17px;
+  color: #526778;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.container .button-group {
+  gap: 9px;
+  justify-content: flex-start;
+}
+
+.container .button-icon {
+  min-height: 40px;
+  padding: 8px 13px;
+  border-radius: 6px;
+  font-size: 15px;
+  line-height: 1.35;
+  box-shadow: none;
+}
+
+.container .button-icon:hover {
+  box-shadow: none;
+  transform: none;
+}
+
+/* Paper figures are part of the reading hierarchy, not tiny identifiers. */
+.container .pub-list {
+  gap: 20px;
+}
+
+.container .pub-card {
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  align-items: start;
+  gap: 26px;
+  padding: 24px;
+  border: 1px solid var(--reading-border) !important;
+  border-left: 3px solid #c3d2df !important;
+  border-radius: 6px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+.container .pub-card.featured {
+  border-color: var(--reading-border) !important;
+  border-left-color: #9eb7cc !important;
+}
+
+.container .pub-image {
+  width: 248px;
+  max-width: 100%;
+  margin: 0;
+  padding: 6px;
+  border: 1px solid #e1e7ed;
+  border-radius: 6px;
+  background: #f9fbfc;
+  box-sizing: border-box;
+}
+
+.container .pub-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  object-position: center;
+  border: 0;
+  border-radius: 2px;
+  box-shadow: none;
+}
+
+.container .pub-content {
+  min-width: 0;
+  width: 100%;
+}
+
+.container .pub-topline {
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 7px 16px;
+  margin-bottom: 11px;
+}
+
+.container .badge {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 14px;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+.container .pub-date {
+  color: #607181;
+  font-size: 14px;
+  line-height: 1.5;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.container .pub-title {
+  margin: 0 0 9px;
+  color: #17354d;
+  font-size: 20px;
+  line-height: 1.4;
+  letter-spacing: -.008em;
+}
+
+.container .pub-authors {
+  margin: 0 0 7px;
+  color: #3d4c59;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.container .pub-authors strong {
+  color: #243f55;
+}
+
+.container .pub-venue {
+  margin: 0 0 12px;
+  color: #5a6e7d;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.container .pub-note {
+  margin: 12px 0;
+  color: #3e4e5d;
+  font-size: 16px;
+  line-height: 1.68;
+}
+
+.container .pub-links {
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 10px;
+}
+
+.container .pub-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 6px 12px;
+  border: 1px solid #cbd9e4;
+  border-radius: 6px;
+  background: #f8fafc;
+  color: #244e70;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  box-shadow: none;
+  transition: background-color .15s ease, border-color .15s ease;
+}
+
+.container .pub-links a:hover {
+  border-color: #9eb7cc;
+  background: #edf3f8;
+  color: #173a55;
+  box-shadow: none;
+  transform: none;
+}
+
+.container .method-tags {
+  gap: 6px;
+  margin: 12px 0 0;
+}
+
+.container .method-label {
+  color: #5a6c7b;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.container .method-tag {
+  padding: 3px 7px;
+  border: 1px solid #e6ecf1;
+  border-radius: 4px;
+  background: #f7f9fb;
+  color: #566a7b;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+/* Shared rhythm for research and experience; dates have their own column. */
+.container #experience .exp-card,
+.container #research .exp-card {
+  margin-bottom: 18px;
+  padding: 23px 24px;
+  border: 1px solid var(--reading-border) !important;
+  border-left: 3px solid #c3d2df !important;
+  border-radius: 6px !important;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+
+.container .exp-card > p:first-child:has(> .right-float) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  align-items: baseline;
+  gap: 8px 24px;
+  margin-bottom: 7px;
+}
+
+.container .exp-card > p:first-child > .right-float {
+  float: none;
+  margin: 0;
+}
+
+.container .item-title {
+  color: var(--heading-ink);
+  font-size: 18px;
+  line-height: 1.45;
+}
+
+.container .right-float,
+.container .item-meta {
+  color: #607181;
+  font-size: 14px;
+  line-height: 1.5;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.container .item-subtitle {
+  margin: 6px 0 13px;
+  color: var(--supporting-ink);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.container .description-list {
+  margin-top: 13px;
+  padding-left: 21px;
+}
+
+.container .description-list,
+.container .description-list li,
+.container .simple-list,
+.container .simple-list li {
+  color: var(--reading-ink);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.container .description-list li {
+  margin-bottom: 8px;
+  padding-left: 2px;
+}
+
+.container .description-list li::marker,
+.container #skills .resume-skills-list li::marker {
+  color: #8398a9;
+}
+
+.container #experience .exp-card .pub-links,
+.container #research .exp-card .pub-links {
+  margin-top: 13px;
+}
+
+.container .lpsim-slide img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  border-color: var(--reading-border);
+  border-radius: 6px;
+}
+
+.container .slideshow-container {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Controls stay below the figure instead of disappearing on a white panel. */
+.container #research-lpsim .slideshow-container { padding-bottom: 54px; }
+.container #research-lpsim .slideshow-container > button.prev,
+.container #research-lpsim .slideshow-container > button.next {
+  top: auto;
+  bottom: 0;
+  left: auto;
+  width: 42px;
+  height: 42px;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  color: #234e70;
+  background: #f3f7fa;
+  border: 1px solid #aebfce;
+  border-radius: 5px;
+  font-size: 19px;
+  line-height: 1;
+  transform: none;
+}
+.container #research-lpsim .slideshow-container > button.prev { right: 51px; }
+.container #research-lpsim .slideshow-container > button.next { right: 0; }
+.container #research-lpsim .slideshow-container > button:hover { color: #173a55; background: #e4edf5; border-color: #527b9b; }
+.container #research-lpsim .slideshow-container > button:focus-visible { outline: 2px solid #315d80; outline-offset: 3px; }
+
+/* A scientific figure can be read at a useful scale on a narrow screen.
+   Only its own viewport scrolls; the page and surrounding prose do not. */
+.container .scientific-figure-pan {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #9dafbf #edf2f6;
+  -webkit-overflow-scrolling: touch;
+}
+
+.container .scientific-figure-pan > a {
+  display: block;
+  min-width: 0;
+}
+
+.container .scientific-figure-pan img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
+
+.container .news-item {
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.container .news-date {
+  color: #536d83;
+  font-size: 15px;
+  line-height: 1.6;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.container .news-text {
+  color: var(--reading-ink);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Dense reference sections remain immediately readable. */
+.container #skills .resume-skills-list {
+  padding-left: 22px;
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.container #skills .resume-skills-list > li {
+  padding: 0 0 15px 3px;
+}
+
+.container #skills .resume-skills-list > li:last-child {
+  padding-bottom: 0;
+}
+
+.container .core-method-row {
+  grid-template-columns: 210px minmax(0, 1fr);
+  gap: 16px 28px;
+  padding: 22px 0;
+  border-bottom-color: var(--reading-border);
+}
+
+.container .core-method-row dt {
+  color: #2b4a63;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.container .core-method-row dd {
+  color: #344b5d;
+  font-size: 16px;
+  line-height: 2;
+}
+
+.container .core-method-refs a {
+  border-radius: 4px;
+}
+
+.container #recognition .recognition-card {
+  gap: 26px;
+  padding: 23px 24px;
+  border: 1px solid var(--reading-border);
+  border-left: 3px solid #aebfce;
+  border-radius: 6px;
+}
+
+.container #recognition .recognition-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.container #recognition .photo-caption {
+  margin-top: 9px;
+  color: var(--supporting-ink);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.container #recognition .recognition-description {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.container #recognition .honors-list {
+  border: 1px solid var(--reading-border);
+  border-left: 3px solid #c3d2df;
+  border-radius: 6px;
+}
+
+.container #recognition .honors-list li {
+  gap: 16px 24px;
+  padding: 15px 20px;
+}
+
+.container #recognition .honor-title {
+  color: var(--reading-ink);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.container #recognition .honor-date {
+  padding-top: 2px;
+  color: #607181;
+  font-size: 14px;
+  line-height: 1.5;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.container #recognition .honor-sources {
+  gap: 5px 16px;
+  margin-top: 7px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.container #education .simple-list > li,
+.container #theses .simple-list > li {
+  margin: 0;
+  padding: 0 0 21px;
+}
+
+.container #education .simple-list > li + li,
+.container #theses .simple-list > li + li {
+  padding-top: 21px;
+  border-top: 1px solid var(--reading-border);
+}
+
+.container #education .simple-list > li > p:first-child {
+  margin-top: 0;
+}
+
+.container #education .simple-list > li > p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 1150px) {
+  .container {
+    padding: 38px 36px 44px;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 900px) {
+  .container .pub-card {
+    grid-template-columns: 202px minmax(0, 1fr);
+    gap: 20px;
+    padding: 21px;
+  }
+
+  .container .pub-image {
+    width: 202px;
+  }
+
+  .container .identity-row {
+    gap: 25px;
+  }
+
+  .container .header-o1 .profile-photo img {
+    width: 140px;
+    height: auto;
+  }
+
+  .container .exp-card > p:first-child:has(> .right-float) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3px;
+  }
+}
+
+@media (max-width: 760px) {
+  .container .core-method-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 9px;
+    padding: 20px 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .container {
+    margin-left: 0;
+    margin-right: 0;
+    padding: 26px 20px 36px;
+    border-left: 0;
+    border-right: 0;
+    border-radius: 0;
+    box-shadow: none;
+    font-size: 16px;
+  }
+
+  .container > section {
+    margin-top: 42px;
+  }
+
+  .container > section > h2 {
+    margin-bottom: 22px;
+    padding-bottom: 11px;
+    font-size: 28px;
+    line-height: 1.25;
+  }
+
+  .container h3 {
+    margin-top: 25px;
+    font-size: 20px;
+  }
+
+  .container > .profile-section.header-o1 {
+    padding-bottom: 26px;
+  }
+
+  .container .profile-identity h1 {
+    margin: 0 0 17px;
+    min-height: 104px;
+    padding-right: 104px;
+    font-size: 34px;
+    line-height: 1.12;
+  }
+
+  .container .profile-role {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .container .profile-role strong {
+    margin-bottom: 11px;
+    font-size: 17px;
+    line-height: 1.4;
+  }
+
+  .container .header-o1 .profile-info {
+    margin-top: 20px;
+  }
+
+  .container .header-o1 .intro-note {
+    margin-bottom: 19px;
+    font-size: 16px;
+    line-height: 1.72;
+  }
+
+  .container .profile-contact {
+    margin-bottom: 18px;
+    font-size: 16px;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+  }
+
+  .container .button-group {
+    gap: 8px;
+  }
+
+  .container .button-icon {
+    min-height: 39px;
+    padding: 8px 11px;
+    font-size: 14px;
+  }
+
+  .container .pub-list {
+    gap: 18px;
+  }
+
+  .container .pub-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    padding: 19px 17px;
+  }
+
+  .container .pub-image {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 6px;
+  }
+
+  .container .pub-image img {
+    height: auto;
+    max-height: none;
+    object-position: center;
+  }
+
+  .container .scientific-figure-pan > img,
+  .container .scientific-figure-pan > a > img {
+    width: 720px;
+    min-width: 720px;
+    max-width: none;
+    height: auto;
+  }
+
+  .container .pub-topline {
+    gap: 7px 12px;
+    margin-bottom: 11px;
+  }
+
+  .container .pub-title {
+    margin-bottom: 10px;
+    font-size: 19px;
+    line-height: 1.43;
+    overflow-wrap: normal;
+  }
+
+  .container .pub-authors,
+  .container .pub-venue,
+  .container .pub-note {
+    font-size: 16px;
+  }
+
+  .container .pub-links {
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  .container .pub-links a {
+    min-height: 38px;
+    padding: 8px 11px;
+    font-size: 14px;
+  }
+
+  .container .method-tags {
+    margin-top: 13px;
+  }
+
+  .container #experience .exp-card,
+  .container #research .exp-card {
+    padding: 19px 17px;
+    margin-bottom: 18px;
+  }
+
+  .container .exp-card > p:first-child:has(> .right-float) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+    margin-bottom: 10px;
+  }
+
+  .container .item-title {
+    font-size: 18px;
+    line-height: 1.48;
+    overflow-wrap: normal;
+  }
+
+  .container .right-float {
+    float: none;
+    display: block;
+    margin-top: 5px;
+  }
+
+  .container .item-subtitle {
+    margin-top: 7px;
+    line-height: 1.65;
+  }
+
+  .container .description-list {
+    padding-left: 19px;
+  }
+
+  .container .description-list li {
+    padding-left: 1px;
+  }
+
+  .container .news-date {
+    font-size: 14px;
+  }
+
+  .container #skills .resume-skills-list {
+    padding-left: 20px;
+    line-height: 1.85;
+  }
+
+  .container #recognition .recognition-card {
+    gap: 20px;
+    padding: 19px 17px;
+  }
+
+  .container #recognition .honors-list li {
+    display: block;
+    padding: 15px 17px;
+  }
+
+  .container #recognition .honor-date {
+    display: block;
+    margin-top: 6px;
+  }
+}

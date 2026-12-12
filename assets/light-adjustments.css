@@ -1,0 +1,26 @@
+/* Small usability adjustments; the original visual styles remain in index.html. */
+html { scroll-padding-top: 85px; }
+img { max-width: 100%; }
+.pub-content, .profile-info { min-width: 0; }
+.pub-venue a, .profile-contact a { overflow-wrap: anywhere; }
+#software .simple-list > li { padding-bottom: 14px; }
+#software .pub-links { margin: 8px 0 0; }
+#software .pub-links a { font-size: .94em; }
+.slideshow-container button { font: inherit; border: 0; background: transparent; }
+a:focus-visible, button:focus-visible { outline: 2px solid #1f4e79; outline-offset: 3px; }
+@media (max-width: 700px) {
+  nav .nav-container { display: block; padding: 5px 16px; }
+  nav .nav-name { display: block; font-size: 1.15em; }
+  nav .nav-links { width: 100%; overflow-x: auto; padding: 2px 0 5px; }
+  nav .nav-links a { padding: 5px 8px; font-size: .88em; }
+  nav { height: 83px; }
+  body { padding-top: 88px; }
+  html { scroll-padding-top: 100px; }
+  .container { margin-top: 12px; padding: 22px 18px; }
+  .pub-card, .exp-card, .profile-info { min-width: 0; }
+  .right-float { float: none; display: block; margin-top: 4px; }
+  .pub-topline, .mobility-title-row { flex-wrap: wrap; }
+  .pub-title, .item-title, .pub-authors, .profile-contact { overflow-wrap: anywhere; }
+  #software .simple-list { padding-left: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

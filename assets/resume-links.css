@@ -1,0 +1,57 @@
+/* Award and skill evidence from the December 11 general resume. */
+.interest-tags .interest-tag {
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+.interest-tags a.resume-linked {
+  color: #1f4e79;
+  text-decoration: underline;
+  text-decoration-color: #9fb6cc;
+  text-underline-offset: 3px;
+}
+.interest-tags a.resume-linked:hover {
+  background: #e2edf7;
+  text-decoration-color: currentColor;
+}
+.interest-tags .linked-skill {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 9px;
+  text-align: left;
+}
+.linked-skill .skill-name { color: #263d50; }
+.linked-skill .skill-ref {
+  font-size: 14px;
+  color: #1f4e79;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.skill-inline a,
+#recognition .honor-title a,
+#recognition .recognition-content .item-title a {
+  color: #1f4e79;
+  text-decoration: underline;
+  text-decoration-color: #9fb6cc;
+  text-underline-offset: 3px;
+}
+.skill-inline a:hover,
+#recognition .honor-title a:hover,
+#recognition .recognition-content .item-title a:hover { text-decoration-color: currentColor; }
+#recognition .honor-title { min-width: 0; }
+#recognition .honor-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 16px;
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: normal;
+}
+.resume-linked:focus-visible,
+.skill-ref:focus-visible,
+.skill-inline a:focus-visible,
+#recognition .honor-title a:focus-visible {
+  outline: 2px solid #1f4e79;
+  outline-offset: 3px;
+}

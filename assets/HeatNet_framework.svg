@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1040" viewBox="0 0 1440 1040" role="img" aria-labelledby="heatnet-framework-title heatnet-framework-description">
+  <title id="heatnet-framework-title">HeatNet study design</title>
+  <desc id="heatnet-framework-description">HeatNet schematic showing study-date selection, local thermal modelling, length-weighted road UTCI and network assessment. Fixed intervention locations update urban form. Thermal and network outcomes are recomputed under the same weather, dates, times and thresholds.</desc>
+  <defs>
+    <linearGradient id="thermal-field" x1="0" y1=".6" x2="1" y2=".4">
+      <stop offset="0" stop-color="#d6e5d7"/>
+      <stop offset=".28" stop-color="#e9e8ca"/>
+      <stop offset=".48" stop-color="#cf865b"/>
+      <stop offset=".63" stop-color="#e2b083"/>
+      <stop offset="1" stop-color="#d5e4db"/>
+    </linearGradient>
+    <pattern id="model-grid" width="30" height="28" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V28" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1"/>
+    </pattern>
+    <pattern id="fine-grid" width="30" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#b6c7be" opacity=".55"/>
+    </pattern>
+    <marker id="arrow-forest" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M1 1 9 5 1 9" fill="none" stroke="#376554" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" markerWidth="8" markerHeight="8" refX="9" refY="5" orient="auto">
+      <path d="m1 1 8 4-8 4" fill="none" stroke="#83968d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <clipPath id="map-clip"><rect width="360" height="280" rx="5"/></clipPath>
+    <g id="city-blocks">
+      <path d="m48 69 65-13 6 54-61 9zM140 54l66 14 3 59-60-12zM235 70l68-14 7 60-73 14zM62 154l61-14 12 61-58 13zM150 143l62 15 6 61-58-13zM240 160l73-15-5 67-61 13z"/>
+    </g>
+    <g id="all-streets" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M35 55 125 35 220 55 315 35M45 140 135 125 225 145 325 130M65 230 150 215 235 240 320 225M35 55 45 140 65 230M125 35 135 125 150 215M220 55 225 145 235 240M315 35 325 130 320 225"/>
+    </g>
+    <g id="left-streets" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M35 55 125 35M45 140 135 125M65 230 150 215M35 55 45 140 65 230M125 35 135 125 150 215"/>
+    </g>
+    <g id="right-streets" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M220 55 315 35M225 145 325 130M235 240 320 225M220 55 225 145 235 240M315 35 325 130 320 225"/>
+    </g>
+    <g id="threshold-streets" fill="none" stroke-linecap="round">
+      <path d="m125 35 95 20m-85 70 90 20m-75 70 85 25"/>
+    </g>
+    <g id="junctions">
+      <circle cx="35" cy="55" r="3.4"/><circle cx="125" cy="35" r="3.4"/>
+      <circle cx="220" cy="55" r="3.4"/><circle cx="315" cy="35" r="3.4"/>
+      <circle cx="45" cy="140" r="3.4"/><circle cx="135" cy="125" r="3.4"/>
+      <circle cx="225" cy="145" r="3.4"/><circle cx="325" cy="130" r="3.4"/>
+      <circle cx="65" cy="230" r="3.4"/><circle cx="150" cy="215" r="3.4"/>
+      <circle cx="235" cy="240" r="3.4"/><circle cx="320" cy="225" r="3.4"/>
+    </g>
+    <g id="destination" fill="#fbfcf9" stroke-width="2.5">
+      <circle r="8"/><circle r="2.4" fill="currentColor" stroke="none"/>
+    </g>
+  </defs>
+
+  <rect width="1440" height="1040" fill="#fbfcf9"/>
+  <g font-family="Inter, Arial, Helvetica, sans-serif" fill="#17392f">
+    <text x="72" y="88" font-size="50" font-weight="600" letter-spacing="-1.7">HeatNet study design</text>
+    <text x="73" y="132" font-size="24" fill="#617269">A shared road geometry connects thermal conditions with network service.</text>
+
+    <path d="M72 177H1368M72 249H1368" fill="none" stroke="#cfdcd2" stroke-width="1.5"/>
+    <g transform="translate(84 198)" stroke="#6b8475" stroke-width="1.8" fill="none" stroke-linecap="round">
+      <rect x="0" y="3" width="27" height="25" rx="3"/>
+      <path d="M0 11h27M7 0v7M20 0v7M7 17h4m5 0h4M7 23h4"/>
+    </g>
+    <text x="129" y="221" font-size="25" font-weight="600">1 · Select study dates</text>
+    <text x="422" y="221" font-size="23" fill="#6e7d73">ERA5-HEAT</text>
+    <path d="M636 195v37" stroke="#cfdcd2" stroke-width="1.5"/>
+    <text x="682" y="221" font-size="25" font-weight="600">Weather + urban form</text>
+    <path d="M1171 214h177" stroke="#aebfb3" stroke-width="1.5"/>
+    <circle cx="1191" cy="214" r="5" fill="#c87e52"/>
+    <circle cx="1288" cy="214" r="5" fill="#779c7c"/>
+
+    <path d="M260 250v27" fill="none" stroke="#83968d" stroke-width="1.7" marker-end="url(#arrow-muted)"/>
+    <text x="73" y="324" font-size="28" font-weight="600" letter-spacing="-.5">2 · Model local heat</text>
+    <text x="528" y="324" font-size="28" font-weight="600" letter-spacing="-.5">3 · Road–time UTCI</text>
+    <text x="983" y="324" font-size="28" font-weight="600" letter-spacing="-.5">4 · Constrain the network</text>
+    <text x="983" y="351" font-size="22" fill="#526b5e">Road UTCI &gt; τ</text>
+    <path d="M491 354v392M946 354v392" stroke="#dce5dd" stroke-width="1.2"/>
+
+    <g transform="translate(72 364) scale(1.08)">
+      <g clip-path="url(#map-clip)">
+        <rect width="360" height="280" fill="url(#thermal-field)"/>
+        <rect width="360" height="280" fill="url(#model-grid)"/>
+        <use href="#city-blocks" fill="#f8faf5" fill-opacity=".54" stroke="#fff" stroke-opacity=".7" stroke-width="1"/>
+        <use href="#all-streets" stroke="#fffaf0" stroke-width="8" stroke-opacity=".8"/>
+        <use href="#all-streets" stroke="#405f50" stroke-width="2.4" stroke-opacity=".85"/>
+        <use href="#junctions" fill="#405f50"/>
+      </g>
+    </g>
+    <g transform="translate(528 364) scale(1.08)">
+      <rect width="360" height="280" rx="5" fill="#f0f4ee"/>
+      <rect width="360" height="280" rx="5" fill="url(#fine-grid)"/>
+      <use href="#city-blocks" fill="#e2eadd"/>
+      <use href="#all-streets" stroke="#fdfdf8" stroke-width="10"/>
+      <use href="#left-streets" stroke="#688f73" stroke-width="6"/>
+      <use href="#right-streets" stroke="#8fa28a" stroke-width="6"/>
+      <use href="#threshold-streets" stroke="#be6a42" stroke-width="6"/>
+      <use href="#junctions" fill="#fbfcf9"/>
+      <path d="m135 125 90 20" fill="none" stroke="#8b4f37" stroke-width="7"/>
+      <g fill="#fff9f0" stroke="#8b4f37" stroke-width="1.5">
+        <circle cx="146.25" cy="127.5" r="4.5"/><circle cx="168.75" cy="132.5" r="4.5"/>
+        <circle cx="191.25" cy="137.5" r="4.5"/><circle cx="213.75" cy="142.5" r="4.5"/>
+      </g>
+    </g>
+    <g transform="translate(983 364) scale(1.08)">
+      <rect width="360" height="280" rx="5" fill="#f0f4ee"/>
+      <rect width="360" height="280" rx="5" fill="url(#fine-grid)"/>
+      <use href="#city-blocks" fill="#e5ebe1"/>
+      <use href="#left-streets" stroke="#fdfdf8" stroke-width="10"/>
+      <use href="#right-streets" stroke="#fdfdf8" stroke-width="10"/>
+      <use href="#left-streets" stroke="#32614e" stroke-width="6"/>
+      <use href="#right-streets" stroke="#9da9a2" stroke-width="5"/>
+      <use href="#threshold-streets" stroke="#c89577" stroke-width="2.5" stroke-dasharray="4 7"/>
+      <g stroke="#32614e" color="#32614e"><use href="#destination" transform="translate(125 35)"/><use href="#destination" transform="translate(150 215)"/></g>
+      <g stroke="#7d8c83" color="#7d8c83"><use href="#destination" transform="translate(325 130)"/><use href="#destination" transform="translate(320 225)"/></g>
+      <circle cx="45" cy="140" r="12" fill="#32614e" stroke="#fff" stroke-width="3"/>
+      <circle cx="45" cy="140" r="3" fill="#fff"/>
+      <path d="M32 140H10" stroke="#32614e" stroke-width="1.5"/>
+      <path d="m168 32 13 24m-13 0 13-24M173 126l13 24m-13 0 13-24M185 214l13 24m-13 0 13-24" stroke="#a65f40" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <path d="M467 514h47" fill="none" stroke="#83968d" stroke-width="1.8" marker-end="url(#arrow-muted)"/>
+    <path d="M923 514h46" fill="none" stroke="#83968d" stroke-width="1.8" marker-end="url(#arrow-muted)"/>
+
+    <text x="73" y="704" font-size="24" fill="#51695b">Shade + radiation</text>
+    <text x="73" y="741" font-size="25" font-weight="600">MRT → UTCI</text>
+
+    <g transform="translate(529 690)" stroke-linecap="round">
+      <path d="M0 8h62M72 8h62M144 8h62" stroke="#b96e48" stroke-width="5"/>
+      <g fill="#fbfcf9" stroke="#8b4f37" stroke-width="1.7"><circle cx="31" cy="8" r="4.5"/><circle cx="103" cy="8" r="4.5"/><circle cx="175" cy="8" r="4.5"/></g>
+    </g>
+    <text x="529" y="741" font-size="24" fill="#51695b">Length-weighted aggregation</text>
+
+    <text x="983" y="704" font-size="25" font-weight="600">5 · Evaluate network service</text>
+    <circle cx="993" cy="736" r="7" fill="#32614e"/>
+    <text x="1009" y="744" font-size="23" fill="#51695b">Origin</text>
+    <circle cx="1124" cy="736" r="7" fill="#fbfcf9" stroke="#7d8c83" stroke-width="2"/>
+    <circle cx="1124" cy="736" r="2" fill="#7d8c83"/>
+    <text x="1140" y="744" font-size="23" fill="#51695b">Destinations</text>
+
+    <path d="M1180 774v17" stroke="#83968d" stroke-width="1.5" marker-end="url(#arrow-muted)"/>
+    <path d="M1368 814H116M116 814v116h1252" fill="none" stroke="#ccdacf" stroke-width="1.5"/>
+    <text x="156" y="858" font-size="28" font-weight="600" letter-spacing="-.3">Fixed cooling locations</text>
+    <text x="156" y="900" font-size="24" fill="#51695b">Update urban form · repeat stages 2–5</text>
+    <g transform="translate(1135 836)" stroke="#658a6d" stroke-width="2" fill="none" stroke-linejoin="round">
+      <path d="M28 66V38M16 66h24M78 66V27M66 66h24M117 66h42V40h-42z"/>
+      <path d="M28 8C7 8 3 25 12 36c-3 13 29 18 33 3 13-10 5-31-17-31Z" fill="#e4eddf"/>
+      <path d="M78 1C57 1 51 18 59 29c-2 13 30 18 35 3 12-10 5-31-16-31Z" fill="#e4eddf"/>
+      <path d="M10 68h163" stroke="#a8bda9"/>
+    </g>
+    <path d="M106 873H36V342h220v15" fill="none" stroke="#376554" stroke-width="2.1" marker-end="url(#arrow-forest)"/>
+    <text x="156" y="969" font-size="23" fill="#617269">Same weather, dates, times and thresholds</text>
+    <text x="1368" y="1011" text-anchor="end" font-size="22" fill="#526b5e">Research schematic</text>
+  </g>
+</svg>
