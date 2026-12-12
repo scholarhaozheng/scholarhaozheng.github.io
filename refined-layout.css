@@ -446,6 +446,15 @@
   padding-bottom: 14px;
 }
 
+.container #manuscript-heatnet .figure-credit {
+  margin: 8px 0 0;
+  color: #64788a;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.container #manuscript-heatnet .figure-credit a { color: inherit; text-decoration: none; }
+.container #manuscript-heatnet .figure-credit a:hover { text-decoration: underline; }
+
 .container .news-date {
   color: #536d83;
   font-size: 15px;

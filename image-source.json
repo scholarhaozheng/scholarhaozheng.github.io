@@ -63,5 +63,19 @@
       "immutableSourceUrl": "https://raw.githubusercontent.com/scholarhaozheng/mobility-network-lab/88660d96ea06fe297b22b292c07306b5e88ee9b1/docs/assets/atlas/figures/g-f037.png",
       "sourceSha256": "c0104079573dff6702bde4df25e028b9860964f97e875ed8fd8e6efd2c7a6b23"
     }
-  ]
+  ],
+  "publicationCovers": {
+    "HeatNet": {
+      "sourceDocument": "HeatNet_UTCI_20261020.pdf",
+      "sourceDocumentSHA256": "777427228e6d2e121f8037b96f02a3cc9790502cb7e8538cddc78e1b643bfae5",
+      "sourcePanel": "Page 3, Figure 1A(a): European study locations",
+      "meaning": "Marker colors encode selected dates per city, not heat severity.",
+      "transformation": "Extracted original panel with title, legend, and attribution intact; proportionally resized for web delivery.",
+      "basemapCredits": [
+        "OpenFreeMap",
+        "OpenMapTiles",
+        "OpenStreetMap contributors"
+      ]
+    }
+  }
 }
