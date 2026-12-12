@@ -42,7 +42,6 @@ h3 { font-size:21px; color:#415b72; margin:24px 0 16px; }
 .mobility-subtitle { font-size:17px; }
 .mobility-description { font-size:17px; line-height:1.65; }
 .mobility-status,.mobility-facts span,.mobility-links a { font-size:14px; }
-.news-scrollbox { max-height:none!important; height:auto!important; overflow:visible!important; }
 .news-item { padding:13px 0; }
 .news-date { font-size:15px; }
 .news-text { font-size:16px; }
