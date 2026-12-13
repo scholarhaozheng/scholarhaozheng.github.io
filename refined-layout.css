@@ -119,6 +119,61 @@
   line-height: 1.6;
 }
 
+/* Inline research links share the symbols used in Core Method Areas. */
+.container .intro-note .intro-research-link {
+  display: inline;
+  color: #285d7d;
+  font-weight: inherit;
+  white-space: normal;
+  text-decoration: underline;
+  text-decoration-color: #b6c8d5;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.container .intro-note .intro-research-link:hover {
+  color: #173b58;
+  text-decoration-color: currentColor;
+}
+
+.container .intro-note .intro-research-link:focus-visible {
+  outline: 2px solid #315d80;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.container .intro-link-tail { white-space: nowrap; }
+
+.container .intro-link-icon {
+  display: inline-block;
+  width: .9em;
+  height: .9em;
+  margin-left: .22em;
+  vertical-align: -.1em;
+}
+
+.container .intro-link-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: -7px 0 18px;
+  color: var(--supporting-ink);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.container .intro-link-legend > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.container .intro-link-legend .intro-link-icon {
+  width: 14px;
+  height: 14px;
+  margin: 0;
+}
+
 .container .button-group {
   gap: 9px;
   justify-content: flex-start;
